@@ -1,0 +1,6 @@
+# The saved model needs this scikit-learn version
+scikit-learn==1.10.0
+torch>=2.2
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.36
