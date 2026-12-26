@@ -4,7 +4,7 @@
 
 Reads an English news article and says whether it is about business, entertainment, politics, sport or technology.
 
-![Dashboard](docs/dashboard.png)
+![Switching to the LSTM and classifying three articles](docs/demo.gif)
 
 ## Results
 
